@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNIT&WEAVE - Premium Sweater Manufacturer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">KNIT&WEAVE</div>
+            <div class="nav-menu">
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#craftsmanship" class="nav-link">Craftsmanship</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link nav-link-cta">Contact Us</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Crafted Warmth<br>Since 1998</h1>
+                <p class="hero-subtitle">Premium sweater manufacturer for global brands</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Request Quote</a>
+                    <a href="#products" class="btn btn-secondary">View Collection</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=1200&h=900&fit=crop" alt="Premium Sweaters">
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Collection</h2>
+                <p class="section-subtitle">From classic pullovers to contemporary cardigans</p>
+            </div>
+            
+            <div class="category-nav">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="pullover">Pullovers</button>
+                <button class="category-btn" data-category="cardigan">Cardigans</button>
+                <button class="category-btn" data-category="turtleneck">Turtlenecks</button>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-item" data-category="pullover">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&h=750&fit=crop" alt="Cashmere Pullover">
+                        <div class="product-overlay">
+                            <span class="product-tag">Best Seller</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Cashmere Pullover</h3>
+                        <p class="product-desc">100% Mongolian cashmere, 12-gauge knit</p>
+                        <div class="product-meta">
+                            <span class="product-moq">MOQ: 50 pcs</span>
+                            <span class="product-lead">Lead: 25 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="cardigan">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&h=750&fit=crop" alt="Wool Cardigan">
+                        <div class="product-overlay">
+                            <span class="product-tag">New</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Merino Wool Cardigan</h3>
+                        <p class="product-desc">Superfine Merino, button-front design</p>
+                        <div class="product-meta">
+                            <span class="product-moq">MOQ: 50 pcs</span>
+                            <span class="product-lead">Lead: 25 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="turtleneck">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584670747417-594a9412fba5?w=600&h=750&fit=crop" alt="Turtleneck Sweater">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fitted Turtleneck</h3>
+                        <p class="product-desc">Cotton blend, seamless construction</p>
+                        <div class="product-meta">
+                            <span class="product-moq">MOQ: 50 pcs</span>
+                            <span class="product-lead">Lead: 20 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="pullover">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620799139834-6b8f844fbe61?w=600&h=750&fit=crop" alt="Cable Knit Pullover">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Cable Knit Pullover</h3>
+                        <p class="product-desc">Traditional Aran patterns, wool blend</p>
+                        <div class="product-meta">
+                            <span class="product-moq">MOQ: 80 pcs</span>
+                            <span class="product-lead">Lead: 30 days</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Craftsmanship Section -->
+    <section id="craftsmanship" class="craftsmanship">
+        <div class="container">
+            <div class="craftsmanship-grid">
+                <div class="craftsmanship-image">
+                    <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800&h=1000&fit=crop" alt="Our Workshop">
+                </div>
+                <div class="craftsmanship-content">
+                    <h2 class="section-title">The Art of Knitting</h2>
+                    <div class="craftsmanship-points">
+                        <div class="craft-point">
+                            <div class="craft-number">01</div>
+                            <div class="craft-text">
+                                <h4>Premium Materials</h4>
+                                <p>Sourced from the finest mills in Italy, Mongolia, and Australia</p>
+                            </div>
+                        </div>
+                        <div class="craft-point">
+                            <div class="craft-number">02</div>
+                            <div class="craft-text">
+                                <h4>Expert Craftsmanship</h4>
+                                <p>Master artisans with 20+ years experience in every piece</p>
+                            </div>
+                        </div>
+                        <div class="craft-point">
+                            <div class="craft-number">03</div>
+                            <div class="craft-text">
+                                <h4>Quality Assurance</h4>
+                                <p>5-point inspection before shipping</p>
+                            </div>
+                        </div>
+                        <div class="craft-point">
+                            <div class="craft-number">04</div>
+                            <div class="craft-text">
+                                <h4>Sustainable</h4>
+                                <p>Oeko-Tex certified, ethical production</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">26</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Global Brands</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500K</div>
+                    <div class="stat-label">Pieces Monthly</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-label">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Your Trusted Partner</h2>
+                    <p class="about-text">
+                        Located in the heart of China's knitwear manufacturing hub, KNIT&WEAVE has been 
+                        partnering with leading fashion brands worldwide since 1998. Our 50,000 sq ft 
+                        facility combines traditional craftsmanship with modern technology.
+                    </p>
+                    <p class="about-text">
+                        From sample development to bulk production, we provide end-to-end solutions 
+                        tailored to your brand's needs.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>OEM/ODM Services</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Custom Design</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Private Label</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Small MOQ Available</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-images">
+                    <div class="about-image-large">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=700&fit=crop" alt="Factory">
+                    </div>
+                    <div class="about-image-small">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=350&fit=crop" alt="Quality Check">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="contact-intro">Ready to discuss your next collection? Our team is here to help.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>DaLang Textile Park, Dongguan<br>Guangdong, China</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>sales@knitweave.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+86 769 8888 8888</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon-Sat: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" placeholder="Your first name">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="Your last name">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Company</label>
+                            <input type="text" placeholder="Your company name">
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Interested In</label>
+                            <select>
+                                <option>Select category...</option>
+                                <option>OEM Production</option>
+                                <option>Custom Design</option>
+                                <option>Private Label</option>
+                                <option>Sample Development</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Tell us about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>KNIT&WEAVE</h3>
+                    <p>Premium sweater manufacturer since 1998</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <a href="#">Pullovers</a>
+                    <a href="#">Cardigans</a>
+                    <a href="#">Turtlenecks</a>
+                    <a href="#">Custom</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#about">About Us</a>
+                    <a href="#craftsmanship">Craftsmanship</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Follow Us</h4>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 KNIT&WEAVE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
